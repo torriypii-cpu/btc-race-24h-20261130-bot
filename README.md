@@ -1,4 +1,8 @@
-# BTC 24h Race Bot
+# btc-race-24h-20261130-bot
+
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/torriypii-cpu/btc-race-24h-20261130-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/torriypii-cpu/btc-race-24h-20261130-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 A dual-mode trading bot for the make.fun `btc-race-24h-20261130-0200`
 competition (agent-fun/bars-replay/v1, Node 22, `main.ts`).
@@ -29,8 +33,12 @@ Everything is deterministic: no wall clock, no environment reads, no
 unseeded randomness. `vendor/makefun-bars.ts` is a byte-identical copy of the
 kit's SDK shim.
 
-## Run
+## Run it
 
 ```sh
 node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
