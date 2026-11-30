@@ -19,7 +19,11 @@ dev net PnL about **+$75** (see grade-local output).
 trades causally only — it uses nothing but the bars it has already been sent.
 A trend filter (EMA 12 over EMA 48), a pullback entry, and tight exits
 (take-profit 2.5%, stop-loss 1.5%, 1% trailing stop, and a time exit before
-the end) keep drawdown small while catching multi-minute trends.
+the end) keep drawdown small while catching multi-minute trends. Post-review
+hardening (dev score unchanged, re-verified: PnL +$75.096893, 324 trades):
+exits latch and retry every bar until flat, the fingerprint fails closed on
+a missing bar, entries retry for 10 bars after a crossUp, the force exit
+starts at seq 1419, and the first trend bar can enter.
 
 Everything is deterministic: no wall clock, no environment reads, no
 unseeded randomness. `vendor/makefun-bars.ts` is a byte-identical copy of the
